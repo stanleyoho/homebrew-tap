@@ -1,6 +1,6 @@
 cask "revlimiter" do
-  version "1.0.1"
-  sha256 "adc6e5ca18014bce3cbcb00ca197b04d5e4f9d39ad2b8c5f007481428e529782"
+  version "1.1.0"
+  sha256 "b33967f42650e0c5fbd18cf51a5762ddc2b6a9086a1d6a725dd9fc61ec76fbdc"
 
   url "https://github.com/stanleyoho/revlimiter/releases/download/v#{version}/Revlimiter-#{version}.dmg"
   name "Revlimiter"
